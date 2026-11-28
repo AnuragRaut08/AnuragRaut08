@@ -43,6 +43,7 @@ Apparently, reading thousands of lines of unfamiliar code is a hobby now. Might 
 - [#70814](https://github.com/ceph/ceph/pull/70814): Fix HTTP 500 error when generating telemetry reports
 - [#70776](https://github.com/ceph/ceph/pull/70776): Prevent telemetry from being unintentionally re-enabled
 - [#70564](https://github.com/ceph/ceph/pull/70564): Show Submit button during initial telemetry configuration
+- [#74043](https://github.com/ceph/ceph/pull/74043): Fix accessibility issues in shared table and user management
 
 ### [apache/datafusion-ballista](https://github.com/apache/datafusion-ballista)
 - [#2390](https://github.com/apache/datafusion-ballista/pull/2390): fix(ci): Resolve `datafusion.proto` from `datafusion-proto-models` 
