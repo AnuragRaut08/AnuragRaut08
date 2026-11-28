@@ -49,6 +49,7 @@ Apparently, reading thousands of lines of unfamiliar code is a hobby now. Might 
 
 ### [floci-io/floci-gcp](https://github.com/floci-io/floci-gcp)
 - [#193](https://github.com/floci-io/floci-gcp/pull/193): fix(pubsub): deliver messages to push subscriptions
+- [#747](https://github.com/floci-io/floci-gcp/pull/747): fix(bigquery): round UNIX_SECONDS down to whole seconds
 ---
 
 
