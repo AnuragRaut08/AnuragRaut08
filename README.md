@@ -30,6 +30,7 @@ Apparently, reading thousands of lines of unfamiliar code is a hobby now. Might 
 - [#22451](https://github.com/apache/datafusion/pull/22451): refactor: add try_to_proto to `HashTableLookupExpr`
 - [#22425](https://github.com/apache/datafusion/pull/27425): fix: update tpchgen-cli commands for v4
 
+
 ### [apache/arrow](https://github.com/apache/arrow)
 - [#51357](https://github.com/apache/arrow/pull/51357): GH-51097: Fix Parquet null counts for fixed-width leaves
 - [#51093](https://github.com/apache/arrow/pull/51093): GH-51029: [C++] Fix `MapArray` validation with unknown null counts
