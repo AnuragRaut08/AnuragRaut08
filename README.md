@@ -40,7 +40,7 @@ Apparently, reading thousands of lines of unfamiliar code is a hobby now. Might 
 - [#72008](https://github.com/ceph/ceph/pull/72008): Add telemetry notification regression tests
 - [#71928](https://github.com/ceph/ceph/pull/71928): Validate telemetry license agreement
 - [#71786](https://github.com/ceph/ceph/pull/71786): Fix RGW multisite edit and delete actions
-- [#71642](https://github.com/ceph/ceph/pull/71642): Improve RGW sync metric path parsing for special characters in zone names
+- [#71642](https://github.com/ceph/ceph/pull/71642): Improve RGW sync metric path parsing for special characters in the zone names
 - [#70814](https://github.com/ceph/ceph/pull/70814): Fix HTTP 500 error when generating telemetry reports
 - [#70776](https://github.com/ceph/ceph/pull/70776): Prevent telemetry from being unintentionally re-enabled
 - [#70564](https://github.com/ceph/ceph/pull/70564): Show Submit button during initial telemetry configuration
