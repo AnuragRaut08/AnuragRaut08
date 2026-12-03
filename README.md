@@ -45,7 +45,7 @@ Apparently, reading thousands of lines of unfamiliar code is a hobby now. Might 
 - [#70776](https://github.com/ceph/ceph/pull/70776): Prevent telemetry from being unintentionally re-enabled
 - [#70564](https://github.com/ceph/ceph/pull/70564): Show Submit button during initial telemetry configuration
 - [#74043](https://github.com/ceph/ceph/pull/74043): Fix accessibility issues in shared table and user management
-- [#73736](https://github.com/ceph/ceph/pull/73736): Fix telemetry preview mismatch with CLI when enabled- #73736
+- [#73736](https://github.com/ceph/ceph/pull/73736): Fix telemetry preview mismatch with CLI when enabled
 
 
 ### [apache/datafusion-ballista](https://github.com/apache/datafusion-ballista)
