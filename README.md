@@ -49,7 +49,7 @@ Apparently, reading thousands of lines of unfamiliar code is a hobby now. Might 
 
 
 ### [apache/datafusion-ballista](https://github.com/apache/datafusion-ballista)
-- [#2390](https://github.com/apache/datafusion-ballista/pull/2390): fix(ci): Resolve `datafusion.proto` from `datafusion-proto-models` 
+- [#2390](https://github.com/apache/datafusion-ballista/pull/2390): fix(ci): Resolve `datafusion.proto` from `datafusion-proto-models`
 
 ### [floci-io/floci-gcp](https://github.com/floci-io/floci-gcp)
 - [#193](https://github.com/floci-io/floci-gcp/pull/193): fix(pubsub): deliver messages to push subscriptions
