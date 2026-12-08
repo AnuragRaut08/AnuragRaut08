@@ -33,7 +33,7 @@ Apparently, reading thousands of lines of unfamiliar code is a hobby now. Might 
 
 ### [apache/arrow](https://github.com/apache/arrow)
 - [#51357](https://github.com/apache/arrow/pull/51357): GH-51097: Fix Parquet null counts for fixed-width leaves
-- [#51093](https://github.com/apache/arrow/pull/51093): GH-51029: [C++] Fix `MapArray` validation with unknown null counts
+- [#51093](https://github.com/apache/arrow/pull/51093): GH-51029: [C++] Fix `MapArray` validation with unknown null counts 
 
 ### [ceph/ceph](https://github.com/ceph/ceph)
 - [#72889](https://github.com/ceph/ceph/pull/72889): Add BlueStore fragmentation alert to Prometheus dashboard
