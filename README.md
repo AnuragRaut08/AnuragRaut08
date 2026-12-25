@@ -62,5 +62,11 @@ Apparently, reading thousands of lines of unfamiliar code is a hobby now. Might 
 
 
 <p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AnuragRaut08&theme=tokyonight&hide_border=true" />
+</p>
+
+
+
+<p align="center">
   <img src="https://komarev.com/ghpvc/?username=AnuragRaut08&label=Profile%20Views&color=0e75b6&style=flat&base=2350" alt="Profile views" />
 </p>
